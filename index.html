@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>img元素与其他元素的联用</title>
+  </head>
+  <body>
+    <!-- 与a元素的联用 -->
+    <a
+      href="https://baike.baidu.com/item/%E8%A1%80%E6%9C%88/3545482?fromtitle=%E7%BA%A2%E6%9C%88%E4%BA%AE&fromid=26223&fr=aladdin"
+      target="_blank"
+      ><img src="./banner.jpg" alt="这是一张血月图片"
+    /></a>
+
+    <!-- 与figure元素的联用（语义化，让浏览器知道图片、标题、段落文字是相关联的） -->
+    <figure>
+      <img src="./banner.jpg" alt="这是一张血月图片" />
+      <figcaption><h2>血月</h2></figcaption>
+      <p>
+        红色月亮一般是发生月全食的时候会出现的。这是因为浓厚的大气层把紫、蓝、绿、黄光都吸收掉了，只剩下红色光可以穿透过来。月全食时的红月亮也是同样的道理，大气层将红色光折射到月球表面上，所以我们仍然能看到在地影里，红红的月亮挂在天空中。
+      </p>
+    </figure>
+
+    <!-- 与map元素的联用（点击图片的某个区域跳转到对应相关的地址） -->
+    <a
+      href="https://baike.baidu.com/item/%E5%A4%AA%E9%98%B3%E7%B3%BB/173281"
+      target="_blank">
+      <img
+        usemap="#solarMap"
+        src="https://preview.21cnjy.net/files/ad/82/ad82afa5e3c4843e77d2534570f4ae5e.png"
+        alt="这是一张太阳系的图片" />
+    </a>
+    <map name="solarMap">
+      <area
+        shape="circle"
+        coords="589,245,36"
+        href="https://baike.baidu.com/item/%E6%9C%A8%E6%98%9F/222105"
+        alt="木星"
+        style="outline: 2px solid red"
+        target="_blank" />
+      <area
+        shape="rect"
+        coords="562,305,637,349"
+        href="https://baike.baidu.com/item/%E6%9C%A8%E6%98%9F/222105"
+        alt="木星"
+        style="outline: 2px solid red"
+        target="_blank" />
+      <area shape="poly" coords="" href="" alt="木星" />
+    </map>
+  </body>
+</html>
